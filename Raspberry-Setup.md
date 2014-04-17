@@ -1,4 +1,4 @@
-==========================**GutenPrint-Setup**==========================
+# GutenPrint-Setup
 
 `sudo apt-get install 	cups 
 			foomatic-db`
