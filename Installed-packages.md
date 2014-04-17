@@ -1,0 +1,10 @@
+### apt-get:
+[http://wiki.ubuntuusers.de/apt/apt-get?redirect=no](http://wiki.ubuntuusers.de/apt/apt-get?redirect=no)
+
+
+### Git: 
+[http://git-scm.com/book/en/Getting-Started-Installing-Git](http://git-scm.com/book/en/Getting-Started-Installing-Git)
+
+`apt-get install libcurl4-gnutls-dev`
+
+`sudo apt-get install git`
