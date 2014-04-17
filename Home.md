@@ -1,1 +1,13 @@
 Welcome to the PhotoBooth wiki!
+
+
+## Raspberry setup
+
+[Installed packages](https://github.com/Eumel247/PhotoBooth/wiki/Installed-packages)
+
+[GutenPrint setup](https://github.com/Eumel247/PhotoBooth/wiki/GutenPrint-setup)
+
+[Gertduino setup on the RPI](https://github.com/Eumel247/PhotoBooth/wiki/Gertduino-setup-on-the-RPI)
+
+[Raspberry Pi GertDuino Serial communication](https://github.com/Eumel247/PhotoBooth/wiki/Raspberry-Pi-GertDuino-Serial-communication)
+
