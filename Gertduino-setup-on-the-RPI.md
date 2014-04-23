@@ -62,4 +62,10 @@ The hex file for this has already been created but you can use the “make” co
 
 `./program_328 blink.hex`
 
+After trying to teach the RPi and the Gertduino talk to each other the ATMEGA328 crashed...
 
+[http://friendsoftheunicorn.net/content/raspberry-pi-gertduino-serial](http://friendsoftheunicorn.net/content/raspberry-pi-gertduino-serial)
+
+Reconfiguration of the RPi and Atmega setup:
+
+[http://friendsoftheunicorn.net/content/gertduino-setup](http://friendsoftheunicorn.net/content/gertduino-setup)
