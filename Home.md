@@ -3,6 +3,8 @@ Welcome to the PhotoBooth wiki!
 
 ## Raspberry setup
 
+[RPi Backup](http://jankarres.de/2013/08/raspberry-pi-image-backup-erstellen/)
+
 [Installed packages](https://github.com/Eumel247/PhotoBooth/wiki/Installed-packages)
 
 [GutenPrint setup](https://github.com/Eumel247/PhotoBooth/wiki/GutenPrint-setup)
