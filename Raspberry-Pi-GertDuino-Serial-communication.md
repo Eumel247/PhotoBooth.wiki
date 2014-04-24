@@ -25,3 +25,14 @@ void loop() {
   Serial.println("Is there anybody out there?");
 }`
 
+[Changing the CPU frequency of the 328 to 16MHz](http://storyhub.actionaid.org/forums/viewtopic.php?t=65307&p=480503)
+
+`/usr/share/arduino/hardware/arduino/boards.txt`
+
+`gert328.build.f_cpu=12000000L`
+
+to
+
+`gert328.build.f_cpu=16000000L`
+
+
