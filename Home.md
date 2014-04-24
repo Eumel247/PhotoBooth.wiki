@@ -13,3 +13,6 @@ Welcome to the PhotoBooth wiki!
 
 [Raspberry Pi GertDuino Serial communication](https://github.com/Eumel247/PhotoBooth/wiki/Raspberry-Pi-GertDuino-Serial-communication)
 
+## Coding
+
+[Python](https://github.com/Eumel247/PhotoBooth/wiki/Python)
