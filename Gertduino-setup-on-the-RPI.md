@@ -69,3 +69,7 @@ After trying to teach the RPi and the Gertduino talk to each other the ATMEGA328
 Reconfiguration of the RPi and Atmega setup:
 
 [http://friendsoftheunicorn.net/content/gertduino-setup](http://friendsoftheunicorn.net/content/gertduino-setup)
+
+`cd gertduino/avrdude ./avrsetup`
+
+`1`
