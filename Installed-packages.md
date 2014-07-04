@@ -12,3 +12,9 @@
 ### Misc:
 
 `sudo apt-get install eject`
+
+`sudo apt-get install fuse ntfs-3g` 
+
+ntfs mounten mit:
+
+`sudo mount -t ntfs-3g /dev/sda1 /mnt/ext/ `
