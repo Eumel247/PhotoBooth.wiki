@@ -16,3 +16,5 @@ Welcome to the PhotoBooth wiki!
 ## Coding
 
 [Python](https://github.com/Eumel247/PhotoBooth/wiki/Python)
+
+[ImageMagick](https://github.com/Eumel247/PhotoBooth/wiki/ImageMagick)
