@@ -18,3 +18,11 @@
 ntfs mounten mit:
 
 `sudo mount -t ntfs-3g /dev/sda1 /mnt/ext/ `
+
+Pillow installieren: [http://pi3d.github.io/html/ReadMe.html#setup-on-the-raspberry-pi](http://pi3d.github.io/html/ReadMe.html#setup-on-the-raspberry-pi)
+
+`sudo apt-get install python-dev python-setuptools libjpeg-dev zlib1g-dev libpng12-dev libfreetype6-dev`
+
+`sudo apt-get install python-pip`
+
+`sudo pip install Pillow`
