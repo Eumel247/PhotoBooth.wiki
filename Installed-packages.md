@@ -26,3 +26,5 @@ Pillow installieren: [http://pi3d.github.io/html/ReadMe.html#setup-on-the-raspbe
 `sudo apt-get install python-pip`
 
 `sudo pip install Pillow`
+
+[Pillow Documentation](http://pillow.readthedocs.org/en/latest/)
