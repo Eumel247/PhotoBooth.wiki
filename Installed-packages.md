@@ -28,3 +28,5 @@ Pillow installieren: [http://pi3d.github.io/html/ReadMe.html#setup-on-the-raspbe
 `sudo pip install Pillow`
 
 [Pillow Documentation](http://pillow.readthedocs.org/en/latest/)
+
+dosfstools
