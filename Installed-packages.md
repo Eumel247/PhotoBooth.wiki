@@ -30,3 +30,7 @@ Pillow installieren: [http://pi3d.github.io/html/ReadMe.html#setup-on-the-raspbe
 [Pillow Documentation](http://pillow.readthedocs.org/en/latest/)
 
 dosfstools
+
+dos2unix:
+
+`sudo apt-get install tofrodos`
