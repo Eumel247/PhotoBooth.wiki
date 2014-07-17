@@ -15,6 +15,8 @@
 
 `sudo apt-get install fuse ntfs-3g` 
 
+`fromdos <file>`
+
 ntfs mounten mit:
 
 `sudo mount -t ntfs-3g /dev/sda1 /mnt/ext/ `
