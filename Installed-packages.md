@@ -36,3 +36,5 @@ dosfstools
 dos2unix:
 
 `sudo apt-get install tofrodos`
+
+[http://jankarres.de/2013/11/raspberry-pi-samba-server-installieren/](http://jankarres.de/2013/11/raspberry-pi-samba-server-installieren/)
