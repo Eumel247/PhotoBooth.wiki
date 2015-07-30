@@ -2,4 +2,6 @@
 
 [switch case statement](http://bytebaker.com/2008/11/03/switch-case-statement-in-python/)
 
+[Setting up Python with PIL on Windows](http://wp.stolaf.edu/it/installing-pil-pillow-cimage-on-windows-and-mac/)
+
 `sudo nano /etc/rc.local`
